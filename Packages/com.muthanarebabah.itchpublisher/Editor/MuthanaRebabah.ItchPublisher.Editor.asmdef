@@ -1,0 +1,7 @@
+{
+    "name": "MuthanaRebabah.ItchPublisher.Editor",
+    "rootNamespace": "MuthanaRebabah.ItchPublisher",
+    "references": [],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": true
+}

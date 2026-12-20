@@ -1,0 +1,27 @@
+{
+  "name": "com.muthanarebabah.itchpublisher",
+  "version": "1.0.0",
+  "displayName": "Itch Publisher",
+  "description": "Builds your project for WebGL and uploads it to itch.io in one click, using itch's official butler command-line tool.",
+  "unity": "6000.3",
+  "license": "MIT",
+  "author": {
+    "name": "Muthana Rebabah",
+    "url": "https://github.com/Muthanarabab3h"
+  },
+  "documentationUrl": "https://github.com/Muthanarabab3h/ItchPublisher#readme",
+  "changelogUrl": "https://github.com/Muthanarabab3h/ItchPublisher/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/Muthanarabab3h/ItchPublisher/blob/main/LICENSE",
+  "keywords": ["editor", "itch.io", "butler", "webgl", "build", "publish"],
+  "dependencies": {
+    "com.unity.modules.imgui": "1.0.0",
+    "com.unity.modules.jsonserialize": "1.0.0"
+  },
+  "samples": [
+    {
+      "displayName": "Demo Scene",
+      "description": "A small scene made of Unity primitives to try a first build with (URP).",
+      "path": "Samples~/DemoScene"
+    }
+  ]
+}
